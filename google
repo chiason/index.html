@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>index</title>
+    </head>
+    <body>
+        <div style="text-align: right;">
+           {<a href="googleimage.html">googleimage</a>
+            <br><br>
+            <a href="advance.html" style="text-align: right;">advance</a>} 
+        </div>
+        <form action="https://www.google.com/search" style="text-align: center;">
+         <input type="text" name="q" style="width: 700px; max-width: 95%; height: 45px; border-radius: 1000px; margin: 50px;">
+         <br><br>
+         <input type="submit" value="google search" style="width: 100px; height: 30px; border-radius: 500px;">
+         <input type="submit" name="btnI" value="I'm feeling lucky">
+        </form>
+       
+    </body>
+</html>
